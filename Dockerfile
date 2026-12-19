@@ -2,7 +2,7 @@
 #
 # 构建阶段跑在构建机原生架构上（$BUILDPLATFORM），用 GOARCH 交叉编译出目标架构的静态二进制；
 # 最终阶段只有 COPY、没有 RUN，所以出 arm64 也不需要 QEMU。
-FROM --platform=$BUILDPLATFORM golang:1.24-alpine AS build
+FROM --platform=$BUILDPLATFORM golang:1.27-alpine AS build
 ARG TARGETOS
 ARG TARGETARCH
 ARG VERSION=dev

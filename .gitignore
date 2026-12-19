@@ -1,3 +1,4 @@
 /pushme
 .env
 data/
+.worktrees/
